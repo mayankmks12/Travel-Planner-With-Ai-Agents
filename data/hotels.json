@@ -1,0 +1,19 @@
+[
+  {"id": "H001", "name": "Sea View Resort", "city": "Goa", "type": "Resort", "stars": 4, "price_per_night": 3200, "rating": 4.5, "amenities": ["Pool", "Beach Access", "Spa", "Restaurant"], "location": "Calangute Beach"},
+  {"id": "H002", "name": "Paradise Beach Hotel", "city": "Goa", "type": "Hotel", "stars": 3, "price_per_night": 1800, "rating": 4.1, "amenities": ["Pool", "Restaurant", "WiFi"], "location": "Baga Beach"},
+  {"id": "H003", "name": "The Leela Goa", "city": "Goa", "type": "Luxury", "stars": 5, "price_per_night": 8500, "rating": 4.8, "amenities": ["Private Beach", "Spa", "Multiple Restaurants", "Butler Service"], "location": "Cavelossim"},
+  {"id": "H004", "name": "Goa Beach Hostel", "city": "Goa", "type": "Hostel", "stars": 2, "price_per_night": 800, "rating": 3.8, "amenities": ["WiFi", "Common Kitchen"], "location": "Anjuna"},
+  {"id": "H005", "name": "Sunset Villa", "city": "Goa", "type": "Villa", "stars": 4, "price_per_night": 5500, "rating": 4.6, "amenities": ["Private Pool", "Kitchen", "Garden", "Housekeeping"], "location": "Candolim"},
+  {"id": "H006", "name": "Taj Lands End", "city": "Mumbai", "type": "Luxury", "stars": 5, "price_per_night": 12000, "rating": 4.9, "amenities": ["Sea View", "Spa", "Multiple Restaurants", "Gym"], "location": "Bandra"},
+  {"id": "H007", "name": "The Orchid Mumbai", "city": "Mumbai", "type": "Hotel", "stars": 4, "price_per_night": 4500, "rating": 4.3, "amenities": ["Eco-Certified", "Restaurant", "Business Center"], "location": "Vile Parle"},
+  {"id": "H008", "name": "Zostel Mumbai", "city": "Mumbai", "type": "Hostel", "stars": 2, "price_per_night": 700, "rating": 4.0, "amenities": ["WiFi", "Common Room", "Rooftop"], "location": "Colaba"},
+  {"id": "H009", "name": "ITC Gardenia", "city": "Bangalore", "type": "Luxury", "stars": 5, "price_per_night": 9000, "rating": 4.7, "amenities": ["Pool", "Spa", "Multiple Restaurants", "Gym"], "location": "Residency Road"},
+  {"id": "H010", "name": "Ibis Bangalore", "city": "Bangalore", "type": "Hotel", "stars": 3, "price_per_night": 2200, "rating": 4.2, "amenities": ["Restaurant", "Gym", "WiFi"], "location": "Whitefield"},
+  {"id": "H011", "name": "The Lalit New Delhi", "city": "Delhi", "type": "Luxury", "stars": 5, "price_per_night": 10000, "rating": 4.6, "amenities": ["Pool", "Spa", "Restaurants", "Casino"], "location": "Connaught Place"},
+  {"id": "H012", "name": "Hotel Broadway", "city": "Delhi", "type": "Heritage", "stars": 3, "price_per_night": 2800, "rating": 4.0, "amenities": ["Restaurant", "WiFi", "Heritage Art"], "location": "Old Delhi"},
+  {"id": "H013", "name": "Zostel Delhi", "city": "Delhi", "type": "Hostel", "stars": 2, "price_per_night": 650, "rating": 4.1, "amenities": ["WiFi", "Common Room", "Cafe"], "location": "Paharganj"},
+  {"id": "H014", "name": "Taj Bengal", "city": "Kolkata", "type": "Luxury", "stars": 5, "price_per_night": 9500, "rating": 4.7, "amenities": ["Pool", "Spa", "Restaurants", "Garden"], "location": "Alipore"},
+  {"id": "H015", "name": "Peerless Inn", "city": "Kolkata", "type": "Hotel", "stars": 4, "price_per_night": 3500, "rating": 4.2, "amenities": ["Restaurant", "Gym", "Business Center"], "location": "Chowringhee"},
+  {"id": "H016", "name": "Radisson Blu Chennai", "city": "Chennai", "type": "Hotel", "stars": 5, "price_per_night": 7500, "rating": 4.5, "amenities": ["Pool", "Spa", "Restaurant", "Gym"], "location": "Egmore"},
+  {"id": "H017", "name": "Novotel Hyderabad", "city": "Hyderabad", "type": "Hotel", "stars": 4, "price_per_night": 5000, "rating": 4.4, "amenities": ["Pool", "Restaurant", "Gym", "Business Center"], "location": "HITEC City"}
+]

@@ -1,0 +1,20 @@
+[
+  {"id": "F001", "airline": "IndiGo", "from": "Delhi", "to": "Goa", "departure": "14:00", "arrival": "16:30", "duration_hrs": 2.5, "price": 4800, "seats_available": 12, "date": "2025-02-12"},
+  {"id": "F002", "airline": "Air India", "from": "Delhi", "to": "Goa", "departure": "08:00", "arrival": "10:30", "duration_hrs": 2.5, "price": 5500, "seats_available": 5, "date": "2025-02-12"},
+  {"id": "F003", "airline": "SpiceJet", "from": "Delhi", "to": "Goa", "departure": "18:00", "arrival": "20:30", "duration_hrs": 2.5, "price": 4200, "seats_available": 20, "date": "2025-02-12"},
+  {"id": "F004", "airline": "Vistara", "from": "Delhi", "to": "Goa", "departure": "06:00", "arrival": "08:30", "duration_hrs": 2.5, "price": 6800, "seats_available": 8, "date": "2025-02-12"},
+  {"id": "F005", "airline": "IndiGo", "from": "Mumbai", "to": "Goa", "departure": "10:00", "arrival": "11:15", "duration_hrs": 1.25, "price": 2800, "seats_available": 15, "date": "2025-02-12"},
+  {"id": "F006", "airline": "Air India", "from": "Mumbai", "to": "Goa", "departure": "15:00", "arrival": "16:10", "duration_hrs": 1.17, "price": 3200, "seats_available": 3, "date": "2025-02-12"},
+  {"id": "F007", "airline": "IndiGo", "from": "Bangalore", "to": "Goa", "departure": "09:00", "arrival": "10:05", "duration_hrs": 1.08, "price": 2200, "seats_available": 18, "date": "2025-02-12"},
+  {"id": "F008", "airline": "SpiceJet", "from": "Bangalore", "to": "Goa", "departure": "17:00", "arrival": "18:10", "duration_hrs": 1.17, "price": 1900, "seats_available": 22, "date": "2025-02-12"},
+  {"id": "F009", "airline": "IndiGo", "from": "Delhi", "to": "Mumbai", "departure": "07:00", "arrival": "09:10", "duration_hrs": 2.17, "price": 3500, "seats_available": 10, "date": "2025-02-12"},
+  {"id": "F010", "airline": "Air India", "from": "Delhi", "to": "Mumbai", "departure": "20:00", "arrival": "22:10", "duration_hrs": 2.17, "price": 4000, "seats_available": 7, "date": "2025-02-12"},
+  {"id": "F011", "airline": "IndiGo", "from": "Delhi", "to": "Bangalore", "departure": "11:00", "arrival": "13:30", "duration_hrs": 2.5, "price": 4100, "seats_available": 14, "date": "2025-02-12"},
+  {"id": "F012", "airline": "SpiceJet", "from": "Delhi", "to": "Kolkata", "departure": "06:30", "arrival": "08:45", "duration_hrs": 2.25, "price": 3800, "seats_available": 9, "date": "2025-02-12"},
+  {"id": "F013", "airline": "IndiGo", "from": "Mumbai", "to": "Delhi", "departure": "08:00", "arrival": "10:10", "duration_hrs": 2.17, "price": 3200, "seats_available": 11, "date": "2025-02-15"},
+  {"id": "F014", "airline": "IndiGo", "from": "Goa", "to": "Delhi", "departure": "17:00", "arrival": "19:30", "duration_hrs": 2.5, "price": 4600, "seats_available": 16, "date": "2025-02-15"},
+  {"id": "F015", "airline": "Air India", "from": "Delhi", "to": "Chennai", "departure": "09:00", "arrival": "11:30", "duration_hrs": 2.5, "price": 4500, "seats_available": 6, "date": "2025-02-12"},
+  {"id": "F016", "airline": "IndiGo", "from": "Hyderabad", "to": "Goa", "departure": "13:00", "arrival": "14:15", "duration_hrs": 1.25, "price": 2500, "seats_available": 20, "date": "2025-02-12"},
+  {"id": "F017", "airline": "Vistara", "from": "Kolkata", "to": "Goa", "departure": "06:00", "arrival": "08:30", "duration_hrs": 2.5, "price": 5200, "seats_available": 4, "date": "2025-02-12"},
+  {"id": "F018", "airline": "SpiceJet", "from": "Chennai", "to": "Goa", "departure": "11:00", "arrival": "12:10", "duration_hrs": 1.17, "price": 2100, "seats_available": 25, "date": "2025-02-12"}
+]
